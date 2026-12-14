@@ -1,0 +1,10 @@
+name: eye_rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base>=4.4
+  - bioconductor-deseq2
+  - bioconductor-enhancedvolcano
+  - r-ggplot2
+  - r-ggrepel

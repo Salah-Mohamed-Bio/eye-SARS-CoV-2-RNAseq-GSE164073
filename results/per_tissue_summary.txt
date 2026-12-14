@@ -1,0 +1,6 @@
+cornea: 127 DE genes (up 66, down 61)
+limbus: 143 DE genes (up 43, down 100)
+sclera: 112 DE genes (up 63, down 49)
+DE in all three tissues: 22 genes
+ACAN, ACTC1, C3, CGNL1, CH25H, CTSS, CXCL1, CXCL6, IL32, IL6, IRAK2, KRT18, RELB, RIPOR3, SAMD11, SLC39A8, SOD2, ST8SIA1, TNFAIP2, TNFAIP3, TNFAIP6, WFDC1
+cornea-vs-sclera difference in infection effect: 220 genes with padj < 0.01
